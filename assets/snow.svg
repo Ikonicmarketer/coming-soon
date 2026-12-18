@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 24" preserveAspectRatio="none">
+  <linearGradient id="ice" x2="0" y2="1">
+    <stop stop-color="#fff"/>
+    <stop offset=".48" stop-color="#f8fdff"/>
+    <stop offset="1" stop-color="#b4d9f6"/>
+  </linearGradient>
+  <path fill="url(#ice)" stroke="#cce5fa" stroke-width=".7" d="M2 17Q6 7 30 8Q47 -3 79 5C107 13 126 3 152 8S205 3 235 6Q253 7 268 4Q293 -2 315 6Q351 4 358 16C359 23 344 15 334 17Q310 21 298 16C279 11 267 23 249 18S210 19 185 15S143 21 121 17Q105 13 91 18Q80 22 68 18C49 13 45 23 34 21S24 14 10 19Q1 23 2 17Z"/>
+</svg>
