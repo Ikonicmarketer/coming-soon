@@ -14,9 +14,8 @@
   <script>
     const target = new URL("https://distributorsos.com/system");
     target.search = location.search;
-    if (!target.searchParams.has("am_id")) {
-      target.searchParams.append("am_id", "bryan2099");
-    }
+    target.searchParams.delete("am_id");
+    target.searchParams.append("am_id", "bryan2099");
     document.querySelector("a").href = target.href;
     location.replace(target.href);
   </script>
